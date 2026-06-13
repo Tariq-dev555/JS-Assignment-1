@@ -1,0 +1,11 @@
+alert("Welcome to JS");
+alert("Let's add 2 numbers");
+let num = Number(prompt("Enter first number"));
+let Num = Number(prompt("Enter second number"));
+let sum = num + Num;
+alert("Sum result is : " + sum);
+alert("Let's subtract 2 numbers");
+let num1 = Number(prompt("Enter first number"));
+let Num1 = Number(prompt("Enter second number"));
+let sub = num1 - Num1;
+alert("Subtract result is : " + sub);
