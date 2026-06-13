@@ -9,3 +9,8 @@ let num1 = Number(prompt("Enter first number"));
 let Num1 = Number(prompt("Enter second number"));
 let sub = num1 - Num1;
 alert("Subtract result is : " + sub);
+alert("Let's solve your percentage");
+let om = Number(prompt("Enter your abtained marks"));
+let tm = Number(prompt("Enter your total marks"));
+let per = om * 100 / tm;
+alert("Your percentage is : " + per + "%");
